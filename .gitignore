@@ -1,0 +1,14 @@
+venv/
+node_modules/
+.next/
+__pycache__/
+*.pyc
+.env
+.env.*
+!.env.local.example
+db.sqlite3
+*.bak*
+.vscode/
+/config/
+/manage.py
+/requirements.txt
