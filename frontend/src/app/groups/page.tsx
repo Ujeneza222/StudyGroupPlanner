@@ -1,4 +1,4 @@
-﻿"use client";
+"use client";
 import { useEffect, useState, type ReactNode } from "react";
 import { api } from "@/lib/api";
 
@@ -120,13 +120,7 @@ export default function GroupsPage() {
   const overall = letter(allDone, allPast.length);
 
   const pages = Math.max(1, Math.ceil(count / PAGE_SIZE));
-  const nav = [
-    { href: "/my-groups", label: "Dashboard", icon: "grid" },
-    { href: "/groups", label: "Find groups", icon: "search" },
-    { href: "/sessions", label: "My sessions", icon: "calendar" },
-    { href: "/analytics", label: "Attendance", icon: "chart" },
-    ...(me.role === "leader" ? [{ href: "/leader", label: "Leader page", icon: "shield" }] : []),
-  ];
+  const nav: { href: string; label: string; icon: string }[] = [];
 
   return (
     <div className="min-h-screen bg-[#0b1220] text-slate-100 md:flex">
@@ -135,7 +129,7 @@ export default function GroupsPage() {
           <div className="text-lg font-bold text-indigo-400">Study Group Planner</div>
           <div className="text-xs text-slate-400">Study platform</div>
         </div>
-        <div className="mb-2 px-2 text-xs font-semibold uppercase tracking-wide text-slate-400">Overview</div>
+        
         {nav.map((l) => (
           <a
             key={l.href}
