@@ -25,3 +25,20 @@ input:-webkit-autofill:focus {
   -webkit-text-fill-color: #ffffff;
   caret-color: #ffffff;
 }
+
+
+/* ===== Black theme ===== */
+html, body { background: #000 !important; color: #f1f5f9; }
+body > div { background-color: #000 !important; }
+.min-h-screen.bg-white, .bg-slate-50, .bg-neutral-50 { background-color: #000 !important; }
+.bg-white { background-color: #0f1115 !important; }
+.bg-slate-100 { background-color: #1a1d24 !important; }
+.bg-sky-50 { background-color: #0f2433 !important; }
+.bg-teal-50 { background-color: #0f2a27 !important; }
+.bg-orange-50 { background-color: #2e1c10 !important; }
+.bg-purple-50 { background-color: #231a33 !important; }
+.text-slate-900, .text-neutral-900 { color: #f1f5f9 !important; }
+.text-slate-800, .text-slate-700, .text-slate-600 { color: #cbd5e1 !important; }
+.text-slate-500 { color: #94a3b8 !important; }
+.border-slate-100, .border-slate-200, .border-slate-300 { border-color: #2a2f3a !important; }
+input, select, textarea { background-color: #181b22; color: #f1f5f9; border-color: #2a2f3a; }
